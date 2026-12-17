@@ -1,8 +1,13 @@
 {
   "section": "boletin",
   "label": "Boletines",
-  "count": 9,
+  "count": 10,
   "articles": [
+    {
+      "date": "2026-12-17",
+      "title": "Boletin-10: Mexico Canada Brazil G20",
+      "file": "2026-12-17-Boletin-10: Mexico Canada Brazil G20.md"
+    },
     {
       "date": "2026-11-12",
       "title": "Boletin-09: Deficit comercial mex-usa",
