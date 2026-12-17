@@ -41,8 +41,6 @@ El acuerdo anunciado por México, Brasil y Canadá al margen del G20, orientado 
 
 La tesis de los **rieles paralelos** no es una apuesta romántica por "derrocar" al dólar ni un divorcio automático de los grandes mercados existentes: es ingeniería de flujo aplicada a un mundo donde la restricción ya no se percibe neutral. Con **Goldratt** fijamos la mecánica de bypass ante una restricción incontrolable; con **Turchin** entendemos por qué la fricción política y fiscal impide resolver el cuello de botella de raíz; y con **Bardi** vigilamos cuándo la acumulación de tensiones y rutas alternas cruza un umbral no lineal.
 
-En nuestra conversación dialéctica, ¿qué ángulo prefieres afinar a continuación: **cómo medir si un riel paralelo (como CIPS/mBridge o el eje MX–BR–CA) ya gana masa crítica real frente al canal principal**, o **cómo se transmite el choque de tasas y bonos entre EE. UU. y Japón hacia la liquidez global**?
-
 [Brazil, Mexico and Canada announce cooperation and increased trade](https://agenciabrasil.ebc.com.br/en/internacional/noticia/2026-12/brazil-mexico-and-canada-announce-cooperation-and-increased-trade)
 
 Este reporte de Agência Brasil resume el anuncio trilateral de cooperación y comercio entre Brasil, México y Canadá tras la cumbre del G20 en Miami, incluyendo las áreas de minerales críticos, seguridad alimentaria y defensa del marco multilateral.
